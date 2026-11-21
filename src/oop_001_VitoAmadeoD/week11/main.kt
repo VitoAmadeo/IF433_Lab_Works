@@ -22,4 +22,9 @@ fun main()
         println("Log before adding: $it")
     }.add(4)
     println("After added number 4: $number")
+
+    println("\n--- Test With ---")
+    with(user){
+        println("User Detail -> Name: $name, Age: $age")
+    }
 }
