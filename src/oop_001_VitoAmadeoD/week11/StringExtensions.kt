@@ -1,4 +1,16 @@
 package oop_001_VitoAmadeoD.week11
 
-class StringExtensions {
+fun String.addGreeting():String
+{
+    return "Hello $this"
+}
+
+fun String.repeatTimes(n:Int): String
+{
+    return this.repeat(n)
+}
+
+fun String?.isNullOrEmptyCustom(): Boolean
+{
+    return this == null || this.isEmpty()
 }
