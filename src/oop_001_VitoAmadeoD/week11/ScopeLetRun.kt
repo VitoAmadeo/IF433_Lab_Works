@@ -9,4 +9,11 @@ fun main()
         it.length
     }
     println("name length: $length")
+
+    println("\n--- test run function ---")
+    val result ="Kotlin".run {
+        println("Processing the word: ${this}")
+        length * 2
+    }
+    println("Calculation result: $result")
 }
