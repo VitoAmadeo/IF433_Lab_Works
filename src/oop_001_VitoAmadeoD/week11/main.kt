@@ -9,10 +9,17 @@ fun main()
     val text: String? = null
     println("is null / empty? ${text.isNullOrEmptyCustom()}")
 
-    println("--- Test Apply ---")
+    println("\n--- Test Apply ---")
     val user = User().apply{
         name = "Alex"
         age = 25
     }
     println(user)
+
+    println("\n--- Test Also ---")
+    val number = mutableListOf(1, 2, 3)
+    number.also {
+        println("Log before adding: $it")
+    }.add(4)
+    println("After added number 4: $number")
 }
