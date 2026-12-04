@@ -37,4 +37,8 @@ fun main()
     } finally {
         println("Routine dispenser checker successful")
     }
+
+    runCatching{
+        dispenseKibble(requestedGram = 30,  availableGram = 1000,  isJammed = false)
+    }
 }
