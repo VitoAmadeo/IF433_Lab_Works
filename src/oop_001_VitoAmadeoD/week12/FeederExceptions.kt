@@ -8,6 +8,12 @@ class FoodEmptyException(requested: Int, available: Int) :
 class DispenserJamException :
     FeederException("Dispenser Error")
 
-fun dispenseKibble(requestedGram: Int, availableGram: Int, isJammed: Boolean): Int {
+fun dispenseKibble(requestedGram: Int, availableGram: Int, isJammed: Boolean): Int
+{
     require(requestedGram > 0) { "kibble portion must be over 0 gr" }
+
+    if (isJammed)
+    {
+        throw DispenserJamException()
+    }
 }
