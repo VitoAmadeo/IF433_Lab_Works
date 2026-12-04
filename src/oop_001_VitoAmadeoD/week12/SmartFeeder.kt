@@ -34,4 +34,7 @@ fun main()
         println("Alert: ${e.message}")
     } catch (e: Exception) {
         println("There is an error: ${e.message}")
+    } finally {
+        println("Routine dispenser checker successful")
+    }
 }
