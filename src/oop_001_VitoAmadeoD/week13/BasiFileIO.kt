@@ -7,4 +7,7 @@ fun main()
     val file = File("notes.txt")
     file.writeText("Line 1: Initialiatation system")
     println("File successfully written to ${file.absolutePath}")
+
+    file.appendText("Line 2: added new configuratrion\n")
+    println("Text has been appended")
 }
