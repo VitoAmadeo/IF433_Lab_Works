@@ -18,6 +18,6 @@ fun main()
     println("--- Test Read Lines ---")
     val lines = file.readLines()
     lines.forEachIndexed { index, line ->
-        println("Isi Index $index: $line")
+        println("The content inside $index: $line")
     }
 }
