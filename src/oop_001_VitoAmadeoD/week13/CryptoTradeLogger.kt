@@ -48,4 +48,6 @@ fun main()
 {
     val trades = listOf(TradeRecord(1, "BTCUSDT", "Long", 1000.0, 150.5), TradeRecord(2, "ETHUSDT", "Short", 500.0, -45.2), TradeRecord(3, "SOLUSDT", "Long", 300.0, 80.0))
     saveTrades(trades, "crypto_trades.csv")
+
+    File("crypto_trades.csv").appendText("CORRUPT_ID, DOGEUSDT, Hold, XX, YY\n")
 }
