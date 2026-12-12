@@ -4,7 +4,6 @@ class UserValidator
 {
     fun validate(user: User): Boolean = user.email.contains("@") && user.age >= 18
 }
-
 class UserRepository
 {
     fun save(user: User)
