@@ -28,4 +28,8 @@ fun main ()
     println("\n=== RPG ENGINE SIMULATION ===")
     GameManager.startGame()
     GameManager.startGame()
+
+    println("Legendary drop chance: ${ItemRarity.LEGENDARY.dropChance}%")
+    val starterWeapon = Weapon.forgeStarterSword()
+    println("Starter Weapon: ${starterWeapon.item}, Durability: ${starterWeapon.durability}")
 }
