@@ -22,4 +22,11 @@ fun main()
             val sign = if (trade.roe > 0) "+" else ""
             "WIN [${trade.pair} ${trade.position}]: $sign${trade.roe}% ROE (Lev: ${trade.leverage}x)"
         }
+
+    val worstPerformersString = losingTrades
+        .sortedBy { it.roe }
+        .map { trade ->
+            val sign = if (trade.roe > 0) "+" else ""
+            "LOSS [${trade.pair} ${trade.position}]: $sign${trade.roe}% ROE (Lev: ${trade.leverage}x)"
+        }
 }
