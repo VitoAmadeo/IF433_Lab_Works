@@ -40,4 +40,8 @@ fun main()
         sumOf { it.powerLoad }
     }
     println("Total daya seluruh perangkat: $totalPower Watt")
+
+    println("\n=== DEVICE DIAGNOSTICS ===")
+    homeDevices.forEach { device ->
+        println(device.diagnose())}
 }
