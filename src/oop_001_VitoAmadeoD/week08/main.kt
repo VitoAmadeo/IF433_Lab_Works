@@ -36,4 +36,10 @@
 //
 //    val safeString = someObject as? String ?: "unknown string"
 //    println("Cast Result + fallback: $safeString")
+
+//    println("\n=== TEST JAVA INTEROP ===")
+//    val javaResponse = LegacyJavaAPI.fetchServerStatus()
+//    val statusLength = javaResponse!!.length
+//    println("Status dari Java: $javaResponse (Length: $statusLength)")
 //}
+
