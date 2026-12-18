@@ -29,4 +29,9 @@ fun main()
     searchResult?.let { foundDevice ->
         println(foundDevice.diagnose())
     }
+
+    with(homeDevices) {
+        println("=== SMART HOME SUMMARY ===")
+        println("Total perangkat terdaftar: ${this.size}")
+    }
 }
