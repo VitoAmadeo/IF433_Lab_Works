@@ -29,4 +29,8 @@ fun main()
             val sign = if (trade.roe > 0) "+" else ""
             "LOSS [${trade.pair} ${trade.position}]: $sign${trade.roe}% ROE (Lev: ${trade.leverage}x)"
         }
+
+    val uniquePairs = tradeHistory
+        .map { it.pair }
+        .toSet()
 }
