@@ -15,4 +15,11 @@ fun main()
     val closedTrades = tradeHistory.filter { it.status == "CLOSED" }
     val winningTrades = closedTrades.filter { it.roe > 0 }
     val losingTrades = closedTrades.filter { it.roe <= 0 }
+
+    val topPerformersString = winningTrades
+        .sortedByDescending { it.roe }
+        .map { trade ->
+            val sign = if (trade.roe > 0) "+" else ""
+            "WIN [${trade.pair} ${trade.position}]: $sign${trade.roe}% ROE (Lev: ${trade.leverage}x)"
+        }
 }
