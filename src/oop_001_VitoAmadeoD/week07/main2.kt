@@ -24,4 +24,8 @@ fun main ()
         is ApiResponse.Loading -> "Tampilkan Spinner"
     }
     println(uiMessage)
+
+    println("\n=== RPG ENGINE SIMULATION ===")
+    GameManager.startGame()
+    GameManager.startGame()
 }
