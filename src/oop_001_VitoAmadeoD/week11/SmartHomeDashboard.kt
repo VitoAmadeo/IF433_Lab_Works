@@ -30,8 +30,14 @@ fun main()
         println(foundDevice.diagnose())
     }
 
-    with(homeDevices) {
+    with(homeDevices)
+    {
         println("=== SMART HOME SUMMARY ===")
         println("Total perangkat terdaftar: ${this.size}")
     }
+
+    val totalPower = homeDevices.run{
+        sumOf { it.powerLoad }
+    }
+    println("Total daya seluruh perangkat: $totalPower Watt")
 }
